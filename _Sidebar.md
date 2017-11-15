@@ -1,12 +1,12 @@
 # [ngx-papaparse](https://github.com/Alberthaff/ngx-papaparse/wiki)
 
-Getting started
+## Getting started
 * Parsing CSV
 * Generating CSV
 
-Configuration
+## Configuration
 * Parameters
 * Global configuration
 
-Advanced
+## Advanced
 * [Using workers](https://github.com/Alberthaff/ngx-papaparse/wiki/Using-workers)
