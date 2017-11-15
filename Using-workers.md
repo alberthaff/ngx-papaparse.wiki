@@ -21,9 +21,12 @@ Next we must tell ngx-papaparse where the `papaparse.min.js` file is located onc
 
 Add following to your `AppModule` or the module where you have imported PapaParseModule:
 ```
-{provide: 'PapaParseGlobalConfig', useValue: {
-    workerScriptPath: 'assets/papaparse.min.js'
-}}
+{
+    provide: 'PapaParseGlobalConfig',
+    useValue: {
+        workerScriptPath: 'assets/papaparse.min.js'
+    }
+}
 ```
 
 You should now be able to use workers.
