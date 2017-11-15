@@ -4,7 +4,11 @@ In order for the web-workers to work, we must add papaparse.min.js as an asset, 
 
 Luckily, Angular CLI can do this automatically. Add following to your `assets` in your `.angular-cli.json`:
 
-`{ "glob": "**/papaparse.min.js", "input": "../node_modules/papaparse", "output": "./assets" }`
+`{
+    "glob": "**/papaparse.min.js",
+    "input": "../node_modules/papaparse",
+    "output": "./assets"
+}`
 
 
 This will copy `papaparse.min.js` to `dist/assets` when building the application. Feel free to change the path within `dist`.
