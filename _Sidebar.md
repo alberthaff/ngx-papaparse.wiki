@@ -1,9 +1,9 @@
 # [ngx-papaparse](https://github.com/Alberthaff/ngx-papaparse/wiki)
 
 ## Getting started
-* Installation
-* Parsing CSV
-* Generating CSV
+* [Installation](https://github.com/Alberthaff/ngx-papaparse/wiki/Installation)
+* [Parsing CSV](https://github.com/Alberthaff/ngx-papaparse/wiki/Parsing-CSV)
+* [Generating CSV](https://github.com/Alberthaff/ngx-papaparse/wiki/Generating-CSV)
 
 ## Configuration
 * [Options](https://github.com/Alberthaff/ngx-papaparse/wiki/Options)
