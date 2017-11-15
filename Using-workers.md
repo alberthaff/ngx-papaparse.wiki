@@ -23,7 +23,7 @@ Add following to your `AppModule` or the module where you have imported PapaPars
 ```
 {
     provide: 'PapaParseGlobalConfig',
-    useValue: {
+    useValue: <PapaParseGlobalConfig> {
         workerScriptPath: 'assets/papaparse.min.js'
     }
 }
