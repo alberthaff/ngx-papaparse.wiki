@@ -12,3 +12,7 @@
 
 ## Advanced
 * [Using workers](https://github.com/Alberthaff/ngx-papaparse/wiki/Using-workers)
+
+## Other
+* [Changelog](https://github.com/Alberthaff/ngx-papaparse/blob/master/CHANGELOG.md)
+* [License](https://github.com/Alberthaff/ngx-papaparse/blob/master/LICENSE.md)
