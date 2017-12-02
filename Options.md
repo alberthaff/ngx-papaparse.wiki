@@ -1,4 +1,4 @@
-Options are added as the second parameter in `papa.parse()` and `papa.unparse()`.
+Options and callbacks are added as the second parameter in `papa.parse()` and `papa.unparse()`.
 
 | Option            | Type                          | Explanation   |
 | ----------------- | ----------------------------- | ------------- |
