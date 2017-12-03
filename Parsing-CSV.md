@@ -21,7 +21,6 @@ import { PapaParseService } from 'ngx-papaparse';
   ...
 })
 export class AppComponent {
-
     constructor(private papa: PapaParseService) {
         let csvData = '"Hello","World!"';
         let options = {
