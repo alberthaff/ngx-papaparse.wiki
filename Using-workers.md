@@ -4,7 +4,7 @@ In order for the web-workers to work, we must add papaparse.min.js as an asset, 
 
 Luckily, Angular CLI can do this automatically. Add following to your `assets` in your `.angular-cli.json`:
 
-```
+```json
 {
     "glob": "**/papaparse.min.js",
     "input": "../node_modules/papaparse",
@@ -20,7 +20,7 @@ This will copy `papaparse.min.js` to `dist/assets` when building the application
 Next we must tell ngx-papaparse where the `papaparse.min.js` file is located once the app has been deployed. 
 
 Add following to your `AppModule` or the module where you have imported PapaParseModule:
-```
+```javascript
 {
     provide: 'PapaParseGlobalConfig',
     useValue: <PapaParseGlobalConfig> {
