@@ -1,7 +1,7 @@
 Global options are added in the module where PapaParseModule is imported.
 
 You add them as a provider:
-```
+```javascript
 import { PapaParseGlobalConfig, PapaParseModule } from 'ngx-papaparse';
 
 @NgModule({
