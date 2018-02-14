@@ -30,7 +30,7 @@ export class AppComponent {
             // Add your options here
         };
         
-        this.papa.parse(data,options);
+        this.papa.unparse(data,options);
     }
 }
 ```
