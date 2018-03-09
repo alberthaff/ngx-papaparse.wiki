@@ -4,14 +4,6 @@ The `papa.unparse()` function can either parse synchronously:
 console.log("Result:", papa.unparse(data,config));
 ```
 
-or asynchronously:
-
-```javascript
-papa.unparse(data, {
-    complete: result => console.log(result)
-});
-```
-
 Following example converts an array to CSV.
 ```javascript
 import { Component } from '@angular/core';
